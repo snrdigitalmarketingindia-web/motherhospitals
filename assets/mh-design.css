@@ -598,6 +598,8 @@ body[data-hero=blood]{--hero-img:url(/assets/visual/hero-blood.webp)}
 body[data-hero=couple]{--hero-img:url(/assets/visual/hero-couple.webp)}
 body[data-hero=lounge]{--hero-img:url(/assets/visual/hero-lounge.webp)}
 body[data-hero=iui]{--hero-img:url(/assets/visual/hero-iui.webp)}
+body[data-hero=pregnancy]{--hero-img:url(/assets/visual/hero-pregnancy.webp)}
+body[data-hero=wellness]{--hero-img:url(/assets/visual/hero-wellness.webp)}
 /* left-aligned heroes (dark service heroes, light blog heroes): photo on the right, soft fade into the band */
 body[data-hero] :is(.page-hero,.hero:not(.hero-light):not(.mh-hero),.article-hero,.blog-hero):not(:has(.hero-img,.hero-photo,.dr-photo-lg,.dr-photo)){position:relative;isolation:isolate;overflow:hidden}
 body[data-hero] :is(.page-hero,.hero:not(.hero-light):not(.mh-hero),.article-hero,.blog-hero):not(:has(.hero-img,.hero-photo,.dr-photo-lg,.dr-photo))::after{content:'';position:absolute;top:0;right:0;bottom:0;left:auto;width:50%;height:auto;margin:0;border:0;border-radius:0;transform:none;animation:none;background:var(--hero-img) center/cover no-repeat;-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.55) 30%,#000 60%);mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.55) 30%,#000 60%);z-index:-1;pointer-events:none}
@@ -608,4 +610,10 @@ body[data-hero] :is(.article-hero-inner,.blog-hero-inner){max-width:760px}
 body[data-hero]>section[style*="#2d1b3d"]:first-of-type{background:linear-gradient(rgba(26,10,46,.84),rgba(45,10,40,.88)),var(--hero-img) center/cover no-repeat,#1a0a2e!important}
 @media(max-width:1100px){
   body[data-hero] :is(.page-hero,.hero:not(.hero-light):not(.mh-hero),.article-hero,.blog-hero):not(:has(.hero-img,.hero-photo,.dr-photo-lg,.dr-photo))::after{width:100%;-webkit-mask-image:none;mask-image:none;opacity:.16}
+}
+
+/* §32 Mobile readability (5 Dec 2026): body copy, lists and table cells never below 15px on phones */
+@media(max-width:768px){
+  body :is(p,li,td):not(footer *,.fb,.fp,.fc,.ai-note,.section-label,.hero-tag,.label,.page-label,.eyebrow,.ttip,.stat-label,.mob-cta-bar *,nav *,.trust-bar *,.breadcrumb *){font-size:max(15px,1em)}
+  body :is(main,section,article,.content,.section-wrap) td{padding-top:.55em;padding-bottom:.55em}
 }

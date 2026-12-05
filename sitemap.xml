@@ -85,43 +85,43 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://motherhospitals.co.in/best-gynecologist-hyderabad.html</loc>
+    <loc>https://motherhospitals.co.in/gynecologist-hyderabad.html</loc>
     <lastmod>2026-10-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://motherhospitals.co.in/best-ivf-center-boduppal-hyderabad.html</loc>
+    <loc>https://motherhospitals.co.in/ivf-center-boduppal.html</loc>
     <lastmod>2026-10-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://motherhospitals.co.in/best-ivf-doctor-hyderabad.html</loc>
+    <loc>https://motherhospitals.co.in/ivf-doctor-hyderabad.html</loc>
     <lastmod>2026-10-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://motherhospitals.co.in/best-ivf-hospital-hyderabad.html</loc>
+    <loc>https://motherhospitals.co.in/ivf-hospital-hyderabad.html</loc>
     <lastmod>2026-10-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://motherhospitals.co.in/best-ivf-hospital-near-me-east-hyderabad.html</loc>
+    <loc>https://motherhospitals.co.in/ivf-center-east-hyderabad.html</loc>
     <lastmod>2026-10-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://motherhospitals.co.in/best-ivf-treatment-male-infertility.html</loc>
+    <loc>https://motherhospitals.co.in/ivf-for-male-infertility-hyderabad.html</loc>
     <lastmod>2026-10-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://motherhospitals.co.in/best-obstetrician-hyderabad.html</loc>
+    <loc>https://motherhospitals.co.in/obstetrician-hyderabad.html</loc>
     <lastmod>2026-10-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -889,12 +889,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://motherhospitals.co.in/ivf-center-boduppal.html</loc>
-    <lastmod>2026-10-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://motherhospitals.co.in/ivf-center-chaitanyapuri.html</loc>
     <lastmod>2026-10-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -926,12 +920,6 @@
   </url>
   <url>
     <loc>https://motherhospitals.co.in/ivf-center-dilsukhnagar.html</loc>
-    <lastmod>2026-10-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://motherhospitals.co.in/ivf-center-east-hyderabad.html</loc>
     <lastmod>2026-10-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -2059,12 +2047,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://motherhospitals.co.in/testimonials.html</loc>
-    <lastmod>2026-10-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://motherhospitals.co.in/thyroid-and-fertility-hyderabad.html</loc>
     <lastmod>2026-10-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -2227,7 +2209,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://motherhospitals.co.in/blog/best-ivf-hospital-boduppal-uppal.html</loc>
+    <loc>https://motherhospitals.co.in/blog/ivf-hospital-boduppal-uppal.html</loc>
     <lastmod>2026-10-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -2999,5 +2981,11 @@
     <lastmod>2026-10-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://motherhospitals.co.in/editorial-policy.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
 </urlset>
