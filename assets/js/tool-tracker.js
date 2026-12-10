@@ -47,7 +47,15 @@
     }
     var res = document.querySelector('.result-box, #result, .results, .result');
     var resText = res ? (res.innerText || '').replace(/\s+/g,' ').trim().slice(0, 600) : '';
-    return (parts.length ? parts.join(' | ') : '(no inputs)') + (resText ? ' || Result: ' + resText : '');
+    // The quiz tools (fertility-assessment, pcos-assessment) answer with .q-opt buttons
+    // and keep the choices in a JS array, so they have no select/radio for the collector
+    // above to read and this fallback is what the team always sees. It said '(no inputs)',
+    // which reads like the submission failed; the score and recommendations did arrive.
+    // Deliberately NOT capturing the answers here: the consent below covers 'my email and
+    // this result', and the 12 answers include smoking, BMI and medical history. Widening
+    // what is collected needs the consent wording changed first.
+    return (parts.length ? parts.join(' | ') : 'Quiz completed - answers not stored')
+      + (resText ? ' || Result: ' + resText : '');
   }
 
   function lang(){ return (window.I18n && I18n.lang === 'te') ? 'te' : 'en'; }
