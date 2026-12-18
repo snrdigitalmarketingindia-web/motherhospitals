@@ -113,7 +113,7 @@ def main():
     args = parser.parse_args()
 
     os.chdir(BASE)
-    pages = sorted(glob.glob('*.html') + glob.glob('blog/*.html'))
+    pages = sorted(glob.glob('*.html') + glob.glob('blog/*.html') + glob.glob('videos/*.html'))
 
     changed = 0
     for path in pages:
