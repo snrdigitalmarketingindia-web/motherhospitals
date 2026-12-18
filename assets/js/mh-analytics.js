@@ -1,7 +1,8 @@
 /* Mother Hospitals — GA4 conversion events + enquiry reference, loaded on every page.
  * phone_call_click  any tel: link        whatsapp_click  any WhatsApp link
  * `link_location` says where on the page the click happened, e.g. mobile_bar, hero, footer.
- * (Lead-form submissions already send `generate_lead` from the form script.)
+ * (Lead-form submissions already send `generate_lead` from the form script; the WhatsApp
+ *  "Ask a question" form sends it from assets/js/mh-ask.js.)
  * WhatsApp links inside a free-tool result card are shares, not enquiries, and are skipped.
  *
  * Enquiry reference: each browser gets one random code (e.g. MH-7K2QX, no personal data).
@@ -11,6 +12,9 @@
  */
 (function () {
   var AREAS = [
+    ['.mhw', 'tool_widget'],
+    ['.mh-ask, #mh-ask', 'ask_form'],
+    ['.mh-next-sec, .mh-home-tools', 'next_step'],
     ['.mh-mid-cta', 'blog_mid_cta'],
     ['.mob-cta-bar', 'mobile_bar'],
     ['.wa-float', 'whatsapp_float'],

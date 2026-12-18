@@ -75,9 +75,9 @@
 .compare-table th{background:var(--purple);color:#fff;padding:0.75rem 1rem;text-align:left}
 .compare-table td{padding:0.7rem 1rem;border-bottom:1px solid #ece0f5;vertical-align:top;line-height:1.7}
 .compare-table tr:nth-child(even) td{background:#faf6ff}</style>
-<link rel="stylesheet" href="/assets/mh-design.css?v=18"/>
+<link rel="stylesheet" href="/assets/mh-design.css?v=19"/>
 <script src="/assets/js/seasonal-banner.js?v=4" defer></script>
-<script src="/assets/js/mh-analytics.js?v=2" defer></script>
+<script src="/assets/js/mh-analytics.js?v=3" defer></script>
 <script src="/assets/js/mh-lang.js?v=1" defer></script>
 </head>
 <body data-hero="newborn">
@@ -278,35 +278,42 @@
 </div>
 </article>
 
-<section style="background:linear-gradient(150deg,#2d1b3d 0%,#1a0a2e 60%,#3d0a20 100%);padding:60px 5%">
-<div style="max-width:700px;margin:0 auto;text-align:center">
-<h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(1.7rem,2.8vw,2.3rem);font-weight:700;color:#fff;line-height:1.2;margin-bottom:0.75rem">Maternity Consultation Book చేయండి</h2>
-<p style="font-size:0.95rem;color:rgba(255,255,255,0.82);max-width:480px;margin:0 auto 1.5rem">Dr. E. Prashanthi Reddy · Normal Delivery Specialist · TSMC Reg: 50624</p>
-<div style="background:rgba(255,255,255,0.06);border-radius:20px;padding:2rem;border:1px solid rgba(255,255,255,0.12)">
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:0.9rem;margin-bottom:1rem">
-<div><label style="display:block;font-size:0.75rem;color:rgba(255,255,255,0.6);font-weight:500;margin-bottom:0.3rem">పేరు *</label><input type="text" id="blc_name" placeholder="మీ పేరు" required style="width:100%;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.2);border-radius:10px;padding:0.7rem 1rem;font-size:0.85rem;color:#fff;outline:none;box-sizing:border-box"/></div>
-<div><label style="display:block;font-size:0.75rem;color:rgba(255,255,255,0.6);font-weight:500;margin-bottom:0.3rem">Phone *</label><input type="tel" id="blc_phone" placeholder="+91 XXXXX XXXXX" required style="width:100%;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.2);border-radius:10px;padding:0.7rem 1rem;font-size:0.85rem;color:#fff;outline:none;box-sizing:border-box"/></div>
+<!-- MHNEXT_START -->
+<section class="mh-next-sec" aria-label="Free tools, next step" lang="te">
+<div class="mh-next-in">
+<h2>మీ కోసం free tools</h2>
+<ul class="mh-tools"><li><a href="/due-date-calculator.html"><span class="ic" aria-hidden="true">🤰</span><b>Due Date Calculator</b><span>LMP, scan లేదా IVF transfer date నుండి</span></a></li><li><a href="/pregnancy-week-tracker.html"><span class="ic" aria-hidden="true">🤱</span><b>Pregnancy Week Tracker</b><span>మీ week, trimester, baby size</span></a></li><li><a href="/conception-calculator.html"><span class="ic" aria-hidden="true">🧬</span><b>Conception Date Calculator</b><span>Due date నుండి conception date</span></a></li><li><a href="/bmi-fertility-calculator.html"><span class="ic" aria-hidden="true">⚖️</span><b>BMI & Fertility</b><span>Asian standards తో BMI</span></a></li></ul>
+<a class="mh-tools-all" href="/fertility-tools.html">అన్ని free tools చూడండి →</a>
+<h2>తర్వాత ఏం చదవాలి?</h2>
+<div class="mh-next"><ul><li><a href="/blog/pregnancy-lo-em-tinavali-telugu.html">Pregnancy లో ఏం తినాలి? ఏం తినకూడదు?</a></li><li><a href="/blog/iui-vs-ivf-telugu.html">IUI vs IVF</a></li><li><a href="/blog/ivf-ke-baad-spotting-normal-a-telugu.html">IVF / Embryo Transfer తర్వాత Spotting Normal అవుతుందా?</a></li></ul>
+<p class="mh-next-svc">ఇది కూడా చూడండి: <a href="/maternity-care-hyderabad.html">Mother Hospitals లో maternity care</a></p></div>
 </div>
-<button onclick="submitBLC()" style="width:100%;background:linear-gradient(135deg,#aa045a,#58037c);color:#fff;padding:0.95rem;border-radius:50px;border:none;cursor:pointer;font-size:0.92rem;font-weight:600">Appointment Book చేయండి &rarr;</button>
-<div id="blc_ok" style="display:none;background:rgba(134,239,172,0.12);border:1px solid rgba(134,239,172,0.3);border-radius:12px;padding:1rem;text-align:center;margin-top:0.9rem">
-<p style="font-weight:600;color:#86efac;margin-bottom:0.2rem">&#9989; Received! మా team contact చేస్తారు.</p>
-<p style="font-size:0.82rem;color:rgba(255,255,255,0.6)">లేదా call చేయండి: <a href="tel:+919705993366" style="color:#e0b0ff;font-weight:700">97059 93366</a></p>
+</section>
+<section id="mh-ask" class="mh-ask-sec" aria-labelledby="mh-ask-h" lang="te">
+<div class="mh-ask">
+<h2 id="mh-ask-h">మీ question అడగండి — WhatsApp లో</h2>
+<p class="mh-ask-sub">Dr. E. Prashanthi Reddy · Mother Hospitals &amp; IVF Center, Boduppal · TSMC Reg: 50624</p>
+<form class="mh-ask-form" data-mh-ask data-lang="te" data-clarity-mask="true" novalidate>
+<div data-step="1">
+<label class="mh-ask-l">మీ పేరు<input type="text" class="mh-ask-name" autocomplete="name" maxlength="60"></label>
+<label class="mh-ask-l">మీ question దేని గురించి?<select class="mh-ask-topic"><option value="">Choose చేయండి</option><option value="ivf">IVF / fertility</option><option value="pregnancy">Pregnancy care</option><option value="gynaecology">Gynaecology</option><option value="other">ఇంకేదైనా</option></select></label>
+<label class="mh-ask-l">మీ question <span class="mh-ask-opt">(optional)</span><textarea class="mh-ask-msg" rows="3" maxlength="500"></textarea></label>
+<p class="mh-ask-err" role="alert" hidden></p>
+<button type="submit" class="mh-ask-next">Continue →</button>
 </div>
-</div></div></section>
-<script>
-function submitBLC(){
-  var n=document.getElementById('blc_name').value.trim();
-  var p=document.getElementById('blc_phone').value.trim();
-  if(!n||!p){alert('పేరు మరియు phone number enter చేయండి.');return;}
-  var fd=new FormData();
-  fd.append('entry.1033771490',n);fd.append('entry.826156409',p);
-  fd.append('entry.1895050244','Blog: Normal Delivery vs C-Section Telugu');
-  fd.append('entry.957846797','Normal delivery vs c-section Telugu blog enquiry');
-  fetch('https://docs.google.com/forms/d/e/1FAIpQLSeApfdnBsBjsoqIU3teeS062EEfuprY-CY8riVIWM8aY0LL9A/formResponse',{method:'POST',mode:'no-cors',body:fd}).catch(function(){});
-  document.getElementById('blc_ok').style.display='block';
-  if(typeof gtag!=='undefined')gtag('event','generate_lead',{'form_type':'blog','page':window.location.pathname});
-}
-</script>
+<div data-step="2" hidden>
+<p class="mh-ask-ready">మీ message ready. WhatsApp open అవుతుంది, message already type అయి ఉంటుంది — send మీరే నొక్కాలి.</p>
+<p class="mh-ask-preview"></p>
+<a class="mh-ask-wa" href="https://wa.me/919052074999" target="_blank" rel="noopener noreferrer">💬 WhatsApp open చేయండి</a>
+<button type="button" class="mh-ask-back">← Edit చేయండి</button>
+</div>
+</form>
+<p class="mh-ask-alt"><a class="mh-ask-call" href="tel:+919705993366">📞 మాట్లాడాలా? Call చేయండి 97059 93366</a></p>
+<p class="mh-ask-note">ఈ page నుండి ఏదీ save అవ్వదు, ఎవరికీ వెళ్లదు. ఎక్కువ bleeding, భరించలేని నొప్పి లేదా కళ్లు తిరిగి పడిపోవడం ఉంటే వెంటనే దగ్గర్లోని emergency కి వెళ్లండి.</p>
+<script src="/assets/js/mh-ask.js?v=1" defer></script>
+</div>
+</section>
+<!-- MHNEXT_END -->
 <!-- FOOTER_START -->
 <footer>
  <div class="footer-wrap">
@@ -408,8 +415,10 @@ function submitBLC(){
 <div class="mob-cta-bar"><div class="mob-cta-bar-inner">
   <a href="tel:+919705993366" class="mob-cta-btn mob-cta-call"><span class="mob-icon">📞</span>Call</a>
   <a href="https://wa.me/919052074999" class="mob-cta-btn mob-cta-wa" target="_blank" rel="noopener noreferrer"><span class="mob-icon">💬</span>WhatsApp</a>
+  <a href="#mh-ask" class="mob-cta-btn mob-cta-ask"><span class="mob-icon">❓</span>Ask a question</a>
   <a href="/contact-us.html" class="mob-cta-btn mob-cta-book"><span class="mob-icon">📅</span>Book Visit</a>
 </div></div>
+<script>document.addEventListener('DOMContentLoaded',function(){var a=document.querySelector('.mob-cta-ask');if(a&&!document.getElementById('mh-ask'))a.href='/contact-us.html#mh-ask';});</script>
 <!-- MOB_END -->
 <!-- WA_START -->
 <a href="https://wa.me/919052074999" class="wa-float" target="_blank" rel="noopener noreferrer" title="WhatsApp Mother Hospitals">💬</a>
