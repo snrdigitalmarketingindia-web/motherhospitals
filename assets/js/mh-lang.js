@@ -4,7 +4,7 @@
   if(document.getElementById('mh-lang')) return;
   if(document.body.classList.contains('mh-tool')) return; /* tool pages have their own EN|తెలుగు switch */
   var bar=document.querySelector('.top-bar'); if(!bar) return;
-  var HUB={en:'/',te:'/ivf-center-hyderabad-telugu.html',hi:'/baccha-nahi-ho-raha-kya-kare.html'};
+  var HUB={en:'/',te:'/telugu.html',hi:'/baccha-nahi-ho-raha-kya-kare.html'};
   var cur=(document.documentElement.lang||'en').slice(0,2).toLowerCase();
   function alt(l){var a=document.querySelector('link[rel="alternate"][hreflang^="'+l+'"]');return a?a.getAttribute('href'):null}
   var box=document.createElement('span'); box.id='mh-lang'; box.setAttribute('role','navigation'); box.setAttribute('aria-label','Language');
