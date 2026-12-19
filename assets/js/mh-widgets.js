@@ -122,8 +122,8 @@
           : t(['What does my AFC scan show along with this AMH?', 'Are my tubes, ovulation and my partner\'s semen test also checked?', 'How long can we try naturally before the next step?'],
               ['ఈ AMH తో పాటు నా AFC scan లో ఏం వచ్చింది?', 'నా tubes, ovulation, మా husband semen test కూడా check చేశారా?', 'Next step కి వెళ్ళే ముందు natural గా ఎంత కాలం try చేయొచ్చు?']);
       html += '<p><strong>' + t('Questions to ask your doctor:', 'Doctor ని అడగాల్సిన questions:') + '</strong></p><ul class="mhw-list">' + q.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul>' +
-        '<p class="mhw-small">' + t('Labs use different methods, so ranges differ slightly. AMH is always read with your age and AFC scan.',
-          'ఒక్కో lab ఒక్కో method వాడుతుంది, అందుకే ranges కొంచెం మారుతాయి. AMH ని ఎప్పుడూ మీ age, AFC scan తో కలిపే చూడాలి.') + '</p>';
+        '<p class="mhw-small">' + t('Labs use different methods, and many Hyderabad lab reports print a much wider normal range than this chart. Your report can say normal even if this tool says above or below. Go by your lab\'s range and your doctor, who reads AMH with your age and AFC scan.',
+          'ఒక్కో lab ఒక్కో method వాడుతుంది. Hyderabad లో చాలా lab reports లో normal range ఈ chart కంటే చాలా ఎక్కువ wide గా ఉంటుంది. అందుకే ఈ tool ఎక్కువ లేదా తక్కువ అని చూపించినా, మీ report లో normal అని ఉండొచ్చు. మీ lab range నే చూడండి; doctor AMH ని మీ age, AFC scan తో కలిపి చూస్తారు.') + '</p>';
       s.show(html, 'AMH Checker (blog)');
     });
   }
@@ -194,9 +194,11 @@
           (dt <= 72
             ? tx('<p>This is within the commonly quoted guide: in early pregnancy hCG often doubles about every 48–72 hours.</p>',
               '<p>ఇది సాధారణంగా చెప్పే guide లోపలే ఉంది: early pregnancy లో hCG చాలా సార్లు 48–72 గంటలకి ఒకసారి double అవుతుంది.</p>')
-            : tx('<p>This is slower than the commonly quoted 48–72 hour guide. A slower rise can still happen in a healthy pregnancy; your doctor may repeat the test or advise a scan.</p>',
-              '<p>ఇది సాధారణంగా చెప్పే 48–72 గంటల guide కంటే slow గా ఉంది. Healthy pregnancy లో కూడా కొన్నిసార్లు slow గా పెరుగుతుంది. Doctor test మళ్ళీ చేయమనొచ్చు, లేదా scan చెప్పొచ్చు.</p>'));
+            : tx('<p>This is slower than the commonly quoted 48–72 hour guide. A slower rise can still happen in a healthy pregnancy, but it needs checking. Please share both reports with your IVF team today; they may repeat the test or advise a scan.</p>',
+              '<p>ఇది సాధారణంగా చెప్పే 48–72 గంటల guide కంటే slow గా ఉంది. Healthy pregnancy లో కూడా కొన్నిసార్లు slow గా పెరుగుతుంది, కానీ check చేయించాలి. ఈ రోజే రెండు reports మీ IVF team కి చూపించండి. వాళ్ళు test మళ్ళీ చేయమనొచ్చు, లేదా scan చెప్పొచ్చు.</p>'));
       }
+      html += tx('<p><strong>Severe or one-sided tummy pain, shoulder-tip pain, heavy bleeding, dizziness or fainting: go to emergency now, whatever the hCG value.</strong> hCG alone cannot rule out a pregnancy outside the uterus (ectopic).</p>',
+        '<p><strong>కడుపులో బాగా నొప్పి లేదా ఒక వైపే నొప్పి, shoulder దగ్గర నొప్పి, heavy bleeding, కళ్ళు తిరగడం లేదా స్పృహ తప్పడం ఉంటే: hCG value ఎంత ఉన్నా వెంటనే emergency కి వెళ్ళండి.</strong> Ectopic pregnancy (uterus బయట pregnancy) లేదని hCG ఒక్కటే చెప్పలేదు.</p>');
       html += '<p class="mhw-small">' + tx('The trend over several tests and the scan matter more than any single number. At higher levels hCG naturally rises more slowly.',
         'ఒక్క number కంటే, కొన్ని tests లో hCG ఎలా పెరుగుతుందో, scan లో ఏం కనిపిస్తుందో అదే important. hCG ఎక్కువ levels కి వెళ్ళాక సహజంగానే slow గా పెరుగుతుంది.') + '</p>';
       s.show(html, 'hCG Doubling Calculator');
