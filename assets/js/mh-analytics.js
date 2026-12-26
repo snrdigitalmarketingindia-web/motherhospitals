@@ -4,6 +4,7 @@
  * (Lead-form submissions already send `generate_lead` from the form script; the WhatsApp
  *  "Ask a question" form sends it from assets/js/mh-ask.js.)
  * WhatsApp links inside a free-tool result card are shares, not enquiries, and are skipped.
+ * social_video_click  a tap on a doctor-video card ([data-svc]): platform and topic only.
  *
  * Enquiry reference: each browser gets one random code (e.g. MH-7K2QX, no personal data).
  * It is added to the WhatsApp message the visitor sends, to every Google Form enquiry
@@ -87,6 +88,11 @@
   document.addEventListener('click', function (e) {
     var link = e.target && e.target.closest ? e.target.closest('a[href]') : null;
     if (!link) return;
+    var sv = link.closest('[data-svc]');
+    if (sv && typeof window.gtag === 'function') {
+      window.gtag('event', 'social_video_click', { platform: sv.getAttribute('data-svc'), video_topic: sv.getAttribute('data-svc-topic') || '', link_location: locationOf(link) });
+      return;
+    }
     /* sharing a free-tool result with friends is not an enquiry (tool-card.js sends a 'share' event) */
     if (link.closest('.mhc')) return;
     var href = link.getAttribute('href') || '';

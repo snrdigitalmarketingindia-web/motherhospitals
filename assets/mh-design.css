@@ -721,3 +721,43 @@ body[data-hero]>section[style*="#2d1b3d"]:first-of-type{background:linear-gradie
   .mob-cta-btn{font-size:.72rem;line-height:1.15;text-align:center;padding:4px 2px}
   .mob-cta-ask{background:#fff;color:var(--purple,#58037c)!important;border:1px solid var(--purple-light,#e8d5f5)!important}
 }
+/* Doctor video card + click-to-load YouTube player (Dec 2026). Nothing loads from YouTube until a tap (assets/js/mh-lite-yt.js). */
+.mh-vid .lyt{position:relative;display:block;width:100%;aspect-ratio:16/9;background:#1a1023;overflow:hidden;border-radius:12px;cursor:pointer}
+.mh-vid .lyt img{width:100%;height:100%;object-fit:cover;display:block}
+.mh-vid .lyt-play{position:absolute;left:50%;top:50%;width:56px;height:40px;margin:-20px 0 0 -28px;border-radius:10px;background:rgba(88,3,124,.88);transition:background .2s}
+.mh-vid .lyt-play::after{content:"";position:absolute;left:22px;top:11px;border-style:solid;border-width:9px 0 9px 15px;border-color:transparent transparent transparent #fff}
+.mh-vid .lyt:hover .lyt-play,.mh-vid .lyt:focus-visible .lyt-play{background:#c8102e}
+.mh-vid .lyt-frame{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:12px;background:#000}
+.mh-vid{display:flex;gap:14px;align-items:flex-start;max-width:720px;margin:20px 0 24px;padding:12px;border:1px solid var(--purple-light,#e8d5f5);border-radius:16px;background:var(--purple-pale,#f7f3fa);text-align:left}
+.mh-vid>.lyt{flex:0 0 42%;max-width:300px;min-height:44px}
+.mh-vid:has(.lyt-frame){flex-direction:column}
+.mh-vid>.lyt-frame{max-width:none}
+.mh-vid-body{min-width:0;flex:1}
+.mh-vid-k{margin:0 0 4px!important;font-size:.78rem!important;font-weight:600;letter-spacing:.02em;color:var(--purple,#58037c)!important;line-height:1.4!important}
+.mh-vid-lang{display:inline-block;padding:0 7px;border-radius:99px;background:#fff;border:1px solid var(--purple-light,#e8d5f5);font-weight:600}
+.mh-vid-t{margin:0 0 6px!important;font-size:1rem!important;font-weight:700;color:#2d1b3d!important;line-height:1.35!important}
+.mh-vid-s{margin:0!important;font-size:.9rem!important;line-height:1.6!important;color:#3d3d5c!important}
+.mh-strip{padding:36px 5% 28px;background:#fff}
+.mh-strip-in{max-width:1100px;margin:0 auto}
+.mh-strip h2{margin:0 0 6px}
+.mh-strip-sub{margin:0 0 16px;color:#5a5a7a}
+.mh-strip-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.mh-strip-row .mh-vid{flex-direction:column;margin:0;max-width:none;background:#fff}
+.mh-strip-row .mh-vid>.lyt{flex:none;max-width:none;width:100%}
+.mh-strip-more{margin:14px 0 0}
+.mh-strip-more a{color:var(--purple,#58037c);font-weight:600}
+@media(max-width:600px){
+  .mh-vid{gap:10px;padding:10px}
+  .mh-vid-t{font-size:.95rem!important}
+  .mh-vid-s{font-size:.86rem!important}
+  .mh-strip-row{display:flex;align-items:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:6px}
+  .mh-strip-row .mh-vid{flex:0 0 78%;scroll-snap-align:start}
+}
+.mh-strip-flat{padding:0 0 32px;background:none}
+.mh-strip-two{grid-template-columns:repeat(2,minmax(0,1fr))}
+/* Shorts: vertical poster on the left, 9:16 player after the tap */
+.mh-vid-v>.lyt{flex:0 0 auto;width:clamp(96px,26%,160px);max-width:none;aspect-ratio:9/16}
+.mh-vid-v>.lyt-frame{aspect-ratio:9/16;max-width:340px;margin:0 auto}
+.mh-strip-row .mh-vid-v{flex-direction:row}
+.mh-strip-row .mh-vid-v>.lyt{width:38%;max-width:150px}
+.mh-strip-row .mh-vid-v:has(.lyt-frame){flex-direction:column}
